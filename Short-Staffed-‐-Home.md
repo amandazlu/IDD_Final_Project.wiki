@@ -3,9 +3,10 @@
 For our final project, we decided to create a collaborative rhythm cooking game.
 
 ## Table of Contents
-1. Designs
-2. Technical Overview
-3. Setup
-4. Reflections
+1. Design Process
+2. Design Patterns
+3. Technical Overview
+4. Setup
+5. Reflections
 
 ## Final Product
