@@ -7,8 +7,7 @@ For our final project, we decided to create a collaborative rhythm cooking game.
 1. Design Process
 2. Design Patterns
 3. Technical Overview
-4. Setup
-5. Reflections
+4. Reflections
 
 ## Final Product
 [add video of game]
