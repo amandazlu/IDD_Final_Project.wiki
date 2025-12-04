@@ -1,3 +1,4 @@
+# Short Staffed
 **Collaborators:** Amanda Lu, Miriam Alex, Shreya Kethi Reddy, Ying Yu Chen  
 
 For our final project, we decided to create a collaborative rhythm cooking game.
@@ -10,3 +11,6 @@ For our final project, we decided to create a collaborative rhythm cooking game.
 5. Reflections
 
 ## Final Product
+[add video of game]
+[add video of someone else using game]
+[add pictures of each device + ui]
