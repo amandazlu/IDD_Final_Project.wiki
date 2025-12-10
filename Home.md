@@ -9,6 +9,15 @@ For our final project, we decided to create a collaborative rhythm cooking game.
 3. Technical Overview
 4. Reflections
 
+Contribution:
+Ying Yu (Elin):
+[] Music chart design
+[] Mixing bowl publisher
+[] Laser cutting: mixing bowl, stove, pan
+[] Animation adding
+[] Music-chart alignment 
+[] Mixing bowl note hit
+
 ## Final Product
 [add video of game]
 [add video of someone else using game]
