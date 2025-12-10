@@ -14,10 +14,10 @@ For our final project, we decided to create a collaborative rhythm cooking game.
 Ying Yu (Elin):
 
 - [] Music chart design
-- [] Mixing bowl publisher
+- [x] Mixing bowl publisher
 - [] Laser cutting: mixing bowl, stove, pan
 - [] Animation adding
-- [] Music-chart alignment
+- [x] Music-chart alignment
 - [] Mixing bowl note hit detection
 
 
@@ -27,5 +27,5 @@ Ying Yu (Elin):
 [add video of someone else using game]
 [add pictures of each device + ui]
 
-## Inference
-Music Game: [太鼓の達人 Taiko no Tatsujin](https://taiko.namco-ch.net/taiko/en/index.php)
+## Reference
+Music Game Reference: [太鼓の達人 Taiko no Tatsujin](https://taiko.namco-ch.net/taiko/en/index.php)
