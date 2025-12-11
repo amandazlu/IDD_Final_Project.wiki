@@ -14,7 +14,7 @@ For our final project, we decided to create a collaborative rhythm cooking game.
 Ying Yu (Elin):
 - [x] Music chart design
 - [x] Mixing bowl publisher
-- [ ] Laser cutting: mixing bowl, stove, pan
+- [x] Laser cutting: mixing bowl, stove, pan
 - [x] Adding animation
 - [x] Music-chart alignment
 - [x] Mixing bowl note hit detection
