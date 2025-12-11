@@ -34,3 +34,4 @@ Amanda Lu
 - Music Game Reference: [太鼓の達人 Taiko no Tatsujin](https://taiko.namco-ch.net/taiko/en/index.php)
 - TJA open source database: [Every Song Ever](https://ese.tjadataba.se/ESE/ESE/src/branch/master)
 - Sprite animation pack (open source): [cooking asset pack](https://pt-pt.itch.io/cute-pixel-cooking-game-starter-pack)
+- Laser Cutting Box: [Boxes.py](https://boxes.hackerspace-bamberg.de/?language=en)
