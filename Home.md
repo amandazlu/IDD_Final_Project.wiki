@@ -35,3 +35,4 @@ Amanda Lu
 - TJA open source database: [Every Song Ever](https://ese.tjadataba.se/ESE/ESE/src/branch/master)
 - Sprite animation pack (open source): [cooking asset pack](https://pt-pt.itch.io/cute-pixel-cooking-game-starter-pack)
 - Laser Cutting Box: [Boxes.py](https://boxes.hackerspace-bamberg.de/?language=en)
+- Laser Cutting Mixing Whisk: [Whisk Wooden Cutout Shape](https://www.etsy.com/listing/1485176003/2-34-whisk-wooden-cutout-shape?dd_referrer=https%3A%2F%2Fwww.google.com%2F)
