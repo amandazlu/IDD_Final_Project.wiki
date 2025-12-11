@@ -12,12 +12,12 @@ For our final project, we decided to create a collaborative rhythm cooking game.
 ## Contributions:
 
 Ying Yu (Elin):
-- [ ] Music chart design
+- [x] Music chart design
 - [x] Mixing bowl publisher
 - [ ] Laser cutting: mixing bowl, stove, pan
-- [ ] Adding animation
+- [x] Adding animation
 - [x] Music-chart alignment
-- [ ] Mixing bowl note hit detection
+- [x] Mixing bowl note hit detection
 
 Amanda Lu
 - [ ] Pan/Stovetop publisher
