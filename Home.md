@@ -31,5 +31,5 @@ Amanda Lu
 [add pictures of each device + ui]
 
 ## Reference
-Music Game Reference: [太鼓の達人 Taiko no Tatsujin](https://taiko.namco-ch.net/taiko/en/index.php)
-TJA open source database: [Every Song Ever](https://ese.tjadataba.se/ESE/ESE/src/branch/master)
+- Music Game Reference: [太鼓の達人 Taiko no Tatsujin](https://taiko.namco-ch.net/taiko/en/index.php)
+- TJA open source database: [Every Song Ever](https://ese.tjadataba.se/ESE/ESE/src/branch/master)
