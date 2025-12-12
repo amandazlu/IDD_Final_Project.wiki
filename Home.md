@@ -20,10 +20,18 @@ Ying Yu (Elin):
 - [x] Mixing bowl note hit detection
 
 Amanda Lu
-- [ ] Pan/Stovetop publisher
-- [ ] Part of Game Logic and Webpage
-- [ ] Parsing music chart into game notes
-- [ ] Some physical artwork/design elements
+- [x] Pan/Stovetop publisher
+- [x] Part of Game Logic and Webpage
+- [x] Parsing music chart into game notes
+- [x] Some physical artwork/design elements
+
+Miriam Alex 
+- [x] High-level game design
+- [x] MQTT publisher-viewer set-up
+- [x] Game logic (e.g. kitchen_viewer) with Amanda
+- [x] Webpage UI with Amanda
+- [x] Logo
+- [x] Code refactoring 
 
 ## Final Product
 [add video of game]
