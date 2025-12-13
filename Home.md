@@ -38,9 +38,9 @@ Miriam Alex
 [add video of someone else using game]
 [add pictures of each device + ui]
 
-<img src="https://github.com/user-attachments/assets/45b99d7a-26c0-497a-b8c9-453a6391da27" height="300">
-<img src="https://github.com/user-attachments/assets/d75ac6bc-be2b-40f7-af99-dd21ffa80e44" height="300">
-<img src="https://github.com/user-attachments/assets/8b884b5d-72a7-4ef9-bd78-5eb41090d8ec" height="300">
+<img src="https://github.com/user-attachments/assets/45b99d7a-26c0-497a-b8c9-453a6391da27" height="280">
+<img src="https://github.com/user-attachments/assets/d75ac6bc-be2b-40f7-af99-dd21ffa80e44" height="280">
+<img src="https://github.com/user-attachments/assets/8b884b5d-72a7-4ef9-bd78-5eb41090d8ec" height="280">
 
 
 https://github.com/user-attachments/assets/d8c2cef9-d246-4488-b37f-b229a448459b
