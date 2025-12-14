@@ -33,6 +33,12 @@ Miriam Alex
 - [x] Logo
 - [x] Code refactoring 
 
+Shreya Kethi Reddy
+- [x] Knife publisher
+- [x] Cutting Board design and prototyping
+- [x] Game-Over scoring & logic
+- [x] Some work on code
+
 ## Final Product
 [add video of game]
 [add video of someone else using game]
