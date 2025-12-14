@@ -58,3 +58,6 @@ https://github.com/user-attachments/assets/d8c2cef9-d246-4488-b37f-b229a448459b
 - Sprite animation pack (open source): [cooking asset pack](https://pt-pt.itch.io/cute-pixel-cooking-game-starter-pack)
 - Laser Cutting Box: [Boxes.py](https://boxes.hackerspace-bamberg.de/?language=en)
 - Laser Cutting Mixing Whisk: [Whisk Wooden Cutout Shape](https://www.etsy.com/listing/1485176003/2-34-whisk-wooden-cutout-shape?dd_referrer=https%3A%2F%2Fwww.google.com%2F)
+- Breath of The Wild Dubious Food (Failure Dish for Game End)[https://zelda-archive.fandom.com/wiki/Dubious_Food]
+- Happy Takoyaki (Success Dish for Game End)[https://promptbase.com/prompt/pixel-art-kawaii-foods?srsltid=AfmBOoolVK4DT7meEEru4jUYl9SoiU_qd4z-jurmZwrfAjrsYJroIn3C]
+- 
