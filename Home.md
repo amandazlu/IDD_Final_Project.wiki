@@ -40,9 +40,7 @@ Shreya Kethi Reddy
 - [x] Some work on code
 
 ## Final Product
-[add video of game]
-[add video of someone else using game]
-[add pictures of each device + ui]
+View our user feedback and demo [here](https://drive.google.com/file/d/13PGKxVVYpnLZz-z0fyskaO_uYfSIGxDm/view?usp=sharing). 
 
 <img src="https://github.com/user-attachments/assets/45b99d7a-26c0-497a-b8c9-453a6391da27" height="280">
 <img src="https://github.com/user-attachments/assets/d75ac6bc-be2b-40f7-af99-dd21ffa80e44" height="280">
